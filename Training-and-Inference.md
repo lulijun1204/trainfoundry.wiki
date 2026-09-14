@@ -40,6 +40,8 @@ Padding 将不同长度样本补到统一 Shape，但会产生无效计算。Buc
 
 ## 3. Decoder-only Transformer
 
+完整公式、真实矩阵计算与 Python 示例见 [Transformer 完整计算过程详解](Transformer-Computation)，以 Rnj 1.5 的公开权重贯穿文本编码、全部 32 层和 KV Cache 验证。
+
 设输入 Token 数为 T，隐藏维度为 D。Token Embedding 将 token_id 映射为 T × D 的向量，位置编码加入顺序信息。每个 Transformer Block 通常包含：
 
 1. Normalization。

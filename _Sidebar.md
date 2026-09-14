@@ -44,6 +44,7 @@
 
 - [数据格式、读取引擎与 Ray](Data-Engines-and-Ray)
 - [模型架构、训练与推理](Training-and-Inference)
+- [Transformer 完整计算过程详解](Transformer-Computation)
 - [技术术语表](Glossary)
 
 ---
